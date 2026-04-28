@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title> Portfolio</title>
+<link rel="stylesheet" href="style.css">
+<link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" rel="stylesheet">
+</head>
+
+<body>
+
+<div class="page">
+
+<aside class="sidebar">
+    <div class="profile">
+        <img src="p.jpeg">
+        <h2>PRAGYA</h2>
+        <span class="tag">Frontend Developer</span>
+    </div>
+
+    <hr>
+
+    <div class="contact">
+        <p><b>Email</b><br> cpragya761@gmail.com</p>
+        <p><b>Phone</b> <br> 8595221866 </p>
+        <p><b>Location</b><br> Uttam Nagar, Delhi</p>
+    </div>
+
+    <hr>
+
+    <div class="social">
+        <a href="https://github.com/pragya863" target="_blank">
+            <i class="fab fa-github"></i>
+        </a>
+
+        <a href="https://www.linkedin.com/in/pragya-chauhan-746144403/" target="_blank">
+            <i class="fab fa-linkedin"></i>
+        </a>
+    </div>
+</aside>
+
+<main class="content">
+
+    <nav>
+        <a onclick="scrollToSection('about')">About</a>
+        <a onclick="scrollToSection('skills')">Skills</a>
+        <a onclick="scrollToSection('education')">Education</a>
+        <a onclick="scrollToSection('projects')">Portfolio</a>
+    </nav>
+
+    <section id="about" class="section">
+        <h1>About Me</h1>
+        <div class="line"></div>
+        <p>
+             I am currently pursuing a B.Sc. (Hons) in Biochemistry while also building my skills in Web 
+            Development and Design. I enjoy combining scientific thinking with creativity to build modern, 
+            user-friendly websites. Learning both science and technology has helped me develop strong problem-solving skills, attention to detail, and a passion for continuous learning. 
+            My goal is to grow as a developer and create impactful digital experiences.
+        </p>
+    </section>
+
+    <section id="skills" class="section">
+        <h1>My  Technical Proficiency</h1>
+        <div class="line"></div>
+
+        <div class="skills">
+            <div class="card"><i class="fa-brands fa-html5"></i><h3>HTML</h3></div>
+            <div class="card"><i class="fa-brands fa-css3-alt"></i><h3>CSS</h3></div>
+            <div class="card"><i class="fa-brands fa-js"></i><h3>JavaScript</h3></div>
+            <div class="card"><i class="fa-brands fa-github"></i><h3>GitHub</h3></div>
+            <div class="card"><i class="fa-solid fa-palette"></i><h3>Canva</h3></div>
+            <div class="card"><i class="fa-brands fa-python"></i><h3>Python</h3></div>
+            <div class="card"><i class="fa-brands fa-php"></i><h3>php</h3></div>
+            <div class="card"><i class="fa-brands fa-wordpress"></i><h3>wordpress</h3></div>
+            <div class="card"><i class="fa-brands fa-bootstrap"></i><h3>bootstrap</h3></div>
+        </div>
+    </section>
+
+    <section id="education" class="section">
+        <h1>Education</h1>
+        <div class="line"></div>
+
+        <div class="timeline">
+            <div class="edu">
+                <span>2026- Present</span>
+                <h3>Bsc Biochemstry(Hons)</h3>
+                <p> IGNOU </p> University</p>
+            </div>
+
+            <div class="edu">
+                <span>2024 - 2025</span>
+                <h3>12th Science (PCB)</h3>
+                <p>CBSE Board</p>
+            </div>
+
+            <div class="edu">
+                <span>2022- 2023</span>
+                <h3>10th CBSE</h3>
+                <p>CBSE Board</p>
+            </div>
+        </div>
+    </section>
+    <section id="projects" class="section">
+        <h1>My Projects</h1>
+        <div class="line"></div>
+
+        <div class="projects">
+
+            <div class="project" onclick="openProject('https://pragya863.github.io/weather-app/')">
+                <img src="https://images.unsplash.com/photo-1504608524841-42fe6f032b4b">
+                <div class="project-info">
+                    <h3>Weather App</h3>
+                    <p>HTML CSS JS</p>
+                </div>
+            </div>
+
+            <div class="project" onclick="openProject('https://pragya863.github.io/calculator/')">
+                <img src="https://images.unsplash.com/photo-1581291518857-4e27b48ff24e">
+                <div class="project-info">
+                    <h3>Calculator App</h3>
+                    <p>JavaScript Project</p>
+                </div>
+            </div>
+
+            <div class="project" onclick="openProject('https://pragya863.github.io/news/')">
+                <img src="https://images.unsplash.com/photo-1504711434969-e33886168f5c">
+                <div class="project-info">
+                    <h3>News Website</h3>
+                    <p>API Based</p>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+</main>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
